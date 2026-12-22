@@ -8,7 +8,7 @@ I enjoy developing things end-to-end: training the model, building the applicati
 
 ##  Let's Connect!
 
-[![Website](https://img.shields.io/badge/Website-0B1526?style=for-the-badge)](https://duranozcelik.github.io/)
+[![Website](https://img.shields.io/badge/Website-FFC72C?style=for-the-badge)](https://duranozcelik.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/duran-%C3%B6z%C3%A7elik-08a998222/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ozcelik.duran17@gmail.com)
 
